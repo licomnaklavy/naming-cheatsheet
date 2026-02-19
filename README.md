@@ -373,7 +373,12 @@ const friend = ['Bob', 'Tony', 'Tanya']
 const friend = 'Bob'
 const friends = ['Bob', 'Tony', 'Tanya']
 ```
-# #   B r a n c h 2   R u l e  
- *   b r a n c h 2 :   a v o i d   c o n t r a c t i o n s   l i k e   ' g e t U s r '  
- >   b r a n c h 2 :   A l w a y s   u s e   ' c a m e l C a s e '  
+<<<<<<< HEAD
+# #   B r a n c h 2   R u l e 
+ 
+ *   b r a n c h 2 :   a v o i d   c o n t r a c t i o n s   l i k e   ' g e t U s r ' 
+ 
+ >   b r a n c h 2 :   A l w a y s   u s e   ' c a m e l C a s e ' 
+ 
+>>>>>>> branch1
  
