@@ -376,4 +376,5 @@ const friends = ['Bob', 'Tony', 'Tanya']
 # #   B r a n c h 1   R u l e  
  *   b r a n c h 1 :   a l w a y s   u s e   d e s c r i p t i v e   n a m e s  
  >   b r a n c h 1 :   R e m e m b e r   t o   u s e   E n g l i s h  
+ #   n e w   c l o n e   c o m m e n t  
  
